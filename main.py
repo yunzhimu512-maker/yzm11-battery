@@ -1,3 +1,6 @@
+# make.fun bounty entry writer.
+# Writes the exact one-line entry to /output/entry.txt when writable,
+# otherwise to ./entry.txt next to this script, as UTF-8 with a trailing newline.
 import os
 
 ENTRY = "3% left. You filmed a sunset for nobody, ignored three chargers, and now I am the emergency."
